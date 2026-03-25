@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Demo</title>
+</head>
+<body>
+
+<h3>Table Example</h3>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th colspan="2">Subjects</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2">Rahul</td>
+        <td>Math</td>
+        <td>90</td>
+    </tr>
+
+    <tr>
+        <td>Science</td>
+        <td>85</td>
+    </tr>
+
+    <tr>
+        <td>Anu</td>
+        <td>Math</td>
+        <td>95</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Timetable</title>
+</head>
+<body>
+
+<h2 align="center">Class Timetable</h2>
+
+<table border="3" cellspacing="5" cellpadding="10" align="center">
+
+    <caption><b>Weekly Timetable - Grade 10</b></caption>
+
+    <tr>
+        <th>Day / Period</th>
+        <th>9:00 - 10:00</th>
+        <th>10:00 - 11:00</th>
+        <th>11:00 - 12:00</th>
+        <th>12:00 - 1:00</th>
+        <th>1:00 - 2:00</th>
+        <th>2:00 - 3:00</th>
+    </tr>
+
+    <tr>
+        <th>Monday</th>
+        <td>English</td>
+        <td>Math</td>
+        <td>Science</td>
+        <td rowspan="6"><b>Lunch Break</b></td>
+        <td>History</td>
+        <td>Computer</td>
+    </tr>
+
+    <tr>
+        <th>Tuesday</th>
+        <td>Math</td>
+        <td>English</td>
+        <td>Geography</td>
+        <td colspan="2" align="center">Computer Lab</td>
+    </tr>
+
+    <tr>
+        <th>Wednesday</th>
+        <td>Science</td>
+        <td>Math</td>
+        <td>English</td>
+        <td>Physical Ed.</td>
+        <td>History</td>
+    </tr>
+
+    <tr>
+        <th>Thursday</th>
+        <td colspan="2" align="center">Science Lab</td>
+        <td>Math</td>
+        <td>English</td>
+        <td>Geography</td>
+    </tr>
+
+    <tr>
+        <th>Friday</th>
+        <td>English</td>
+        <td>Science</td>
+        <td>Math</td>
+        <td colspan="2" align="center">Sports</td>
+    </tr>
+
+    <tr>
+        <th>Saturday</th>
+        <td>Math</td>
+        <td>English</td>
+        <td>Science</td>
+        <td>History</td>
+        <td colspan="2" align="center">Sports</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form>
+<table border="1" cellpadding="5">
+
+<tr>
+    <td>Name:</td>
+    <td><input type="text" name="name"></td>
+</tr>
+
+<tr>
+    <td>Password:</td>
+    <td><input type="password" name="password"></td>
+</tr>
+
+<tr>
+    <td>Age:</td>
+    <td><input type="number" name="age"></td>
+</tr>
+
+<tr>
+    <td>Date of Birth:</td>
+    <td><input type="date" name="dob"></td>
+</tr>
+
+<tr>
+    <td>Gender:</td>
+    <td>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+    </td>
+</tr>
+
+<tr>
+    <td>Hobbies:</td>
+    <td>
+        <input type="checkbox"> Reading
+        <input type="checkbox"> Sports
+        <input type="checkbox"> Music
+    </td>
+</tr>
+
+<tr>
+    <td>Country:</td>
+    <td>
+        <select>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Address:</td>
+    <td>
+        <textarea rows="4" cols="20"></textarea>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2" align="center">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Frames Example</title>
+</head>
+
+<body>
+
+<!-- 3 sections like frames -->
+<iframe width="30%" height="300"
+srcdoc="<h3>Image Frame</h3>
+<img src='https://images.pexels.com/photos/994605/pexels-photo-994605.jpeg' width='200' height='200'>">
+</iframe>
+
+<iframe width="40%" height="300"
+srcdoc="<h3>Text Frame</h3>
+<p>HTML frames divide the browser window into multiple sections,
+each capable of loading a separate document.</p>">
+</iframe>
+
+<iframe width="30%" height="300"
+srcdoc="<h3>Link Frame</h3>
+<a href='https://sasi.ac.in/' target='_blank'>Visit Sasi Website</a>">
+</iframe>
+
+</body>
+</html>
